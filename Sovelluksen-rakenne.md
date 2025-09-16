@@ -11,9 +11,16 @@ Express-Handlebars | Sivumalline dynaamisen datan esittämiseen | npm install ex
 pg | PostgreSQL-tietokantojen käyttäminen | npm install pg
 pg-pool | Useiden samanaikaisten tietokantayhteyksien tuki | npm install pg-pool
 
-# Omat kirjastot
+## Omat kirjastot
 Tavoitteena on pitää pääohjelma app.js mahdollisimman lyhyenä ja helposti luettavana. Web-palvelimen perustoimintihin ja URL-reititykseen kuulumattomat tehtävät on määritelty erillisissä moduuleissa. Ne ilmenevät seuraavasta taulukosta:
 
 Kirjasto | Käyttötarkoitus
 -- | --
 postgres-tools | Tietokantaan liittyvät operaatiot
+
+## Projektin hakemistorakenne
+Projektia varten on luotu seuraava hakemistorakenne:
+
+<img width="305" height="698" alt="image" src="https://github.com/user-attachments/assets/c002158a-1734-4e1b-b0e0-718e650945b0" />
+
+
