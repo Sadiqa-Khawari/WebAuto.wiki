@@ -2,7 +2,7 @@
 Sovellus käyttää ulkoisia kirjastoja sekä joitakin itse luotuja kirjastoja.
 
 ## Ulkoiset kirjastot
-Ulkoiset kirjastot ladataan Node Package Manager-komennoilla NPM-repositoriosta. Sovellus käyttää seuraavia ulkoisia kirjastoja:
+Ulkoiset kirjastot ladataan **Node Package Manager**-komennoilla **NPM**-repositoriosta. Sovellus käyttää seuraavia ulkoisia kirjastoja:
 
 Kirjasto | Käyttötarkoitus | Asennuskomento
 -- | -- | --
@@ -12,7 +12,7 @@ pg | PostgreSQL-tietokantojen käyttäminen | npm install pg
 pg-pool | Useiden samanaikaisten tietokantayhteyksien tuki | npm install pg-pool
 
 ## Omat kirjastot
-Tavoitteena on pitää pääohjelma app.js mahdollisimman lyhyenä ja helposti luettavana. Web-palvelimen perustoimintihin ja URL-reititykseen kuulumattomat tehtävät on määritelty erillisissä moduuleissa. Ne ilmenevät seuraavasta taulukosta:
+Tavoitteena on pitää pääohjelma `app.js` mahdollisimman lyhyenä ja helposti luettavana. Web-palvelimen perustoimintihin ja URL-reititykseen kuulumattomat tehtävät on määritelty erillisissä moduuleissa. Ne ilmenevät seuraavasta taulukosta:
 
 Kirjasto | Käyttötarkoitus
 -- | --
@@ -22,5 +22,18 @@ postgres-tools | Tietokantaan liittyvät operaatiot
 Projektia varten on luotu seuraava hakemistorakenne:
 
 <img width="305" height="698" alt="image" src="https://github.com/user-attachments/assets/c002158a-1734-4e1b-b0e0-718e650945b0" />
+
+## uurihakemisto
+Projektin juurihakemistossa on pääohjelma `app.js` sekä itse tehdyt kirjastot sekä ulkoisten kirjatojen lataamiseen tarvittavat tiedostot. Tiedostojen nimet ja käyttötarkoitukset ilmenevät seuraavasta taulukosta. 
+
+Tiedosto | Käyttötarkoitus
+-- | --
+app.js | Varsinainen Express-sovellus, projektin pääohjelma
+postges-tools.js | Moduuli tietokantaoperaatioiden suorittamiseen
+settings.json | Sovelluksen asetukset
+package.json | Sovelluksen tiedot ja riippuvuudet
+`package-lock.json | Tarkennetut riippuvuudet
+.gitignore | Estää node.js:n roskatiedostojen päivitykset etärepositorioon
+
 
 
