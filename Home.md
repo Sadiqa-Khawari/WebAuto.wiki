@@ -1,3 +1,0 @@
-# Sovelluksen rakenne
-
-## Kirjastot
